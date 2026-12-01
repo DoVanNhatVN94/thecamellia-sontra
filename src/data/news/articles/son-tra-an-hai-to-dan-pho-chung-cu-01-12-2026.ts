@@ -3,9 +3,9 @@ import type { NewsArticle } from "../types";
 export const article = {
   slug: "son-tra-an-hai-to-dan-pho-chung-cu-01-12-2026",
   date: "01.12.2026",
-  title: "An Hải, Sơn Trà 27/11–01/12: sáp nhập 2 tổ dân phố chung cư, bầu tổ trưởng, mưa giảm",
+  title: "An Hải, Sơn Trà 27/11–01/12: sáp nhập 2 tổ dân phố chung cư, bầu tổ trưởng, mưa lớn giảm",
   excerpt:
-    "HĐND phường An Hải thông qua nghị quyết sáp nhập tổ dân phố chung cư Azura vào An Nhơn 02 và tổ dân phố chung cư Monarchy vào An Trung 2, tỷ lệ đồng thuận trên 98%. Ngày 29/11, nhiều tổ dân phố ở Đà Nẵng bầu tổ trưởng nhiệm kỳ 2025–2030. Theo Đài KTTV Trung Bộ, mưa lớn giảm từ chiều 30/11; điểm Sơn Trà dự báo tổng 120 mm trong 10 ngày tới.",
+    "HĐND phường An Hải thông qua nghị quyết sáp nhập tổ dân phố chung cư Azura vào An Nhơn 02 và tổ dân phố chung cư Monarchy vào An Trung 2, tỷ lệ đồng thuận trên 98%. Ngày 29/11, nhiều tổ dân phố ở Đà Nẵng bầu tổ trưởng nhiệm kỳ 2025–2030. Theo Đài KTTV Trung Bộ, mưa lớn giảm từ chiều 30/11; điểm Sơn Trà dự báo tổng 120 mm trong 30/11–09/12.",
   description:
     "Tin An Hải, Sơn Trà 27/11–01/12/2026: HĐND phường An Hải sáp nhập tổ dân phố chung cư Azura vào An Nhơn 02 (771 hộ, 2.400 nhân khẩu) và chung cư Monarchy vào An Trung 2 (1.150 hộ, 3.446 nhân khẩu); bầu tổ trưởng tổ dân phố nhiệm kỳ 2025–2030 ngày 29/11; phường Sơn Trà có 41 tổ dân phố; mưa lớn giảm từ chiều 30/11, Đà Nẵng không có thiệt hại về người.",
   image: "/images/news-son-tra-0112-og.jpg",
@@ -43,7 +43,7 @@ export const article = {
     },
     {
       heading: "Người ở chung cư đọc tin này thế nào?",
-      text: "Tổ dân phố là nơi tổ chức sinh hoạt cộng đồng ở khu dân cư: có chi bộ, Ban công tác Mặt trận, các hội, đoàn thể, và tổ trưởng do cử tri đại diện hộ gia đình bầu. Theo nghị quyết, hai chung cư không còn tổ dân phố riêng mà sinh hoạt chung với tổ dân phố xung quanh. Bài báo và tin của phường không nêu thay đổi gì về ban quản trị, quy chế hay phí quản lý vận hành của hai chung cư; website không suy luận thêm. Anh chị đang ở hoặc định mua căn hộ ở khu vực này có thể hỏi UBND phường hay ban quản lý tòa nhà xem tòa nhà thuộc tổ dân phố nào, tổ trưởng là ai, để biết nơi liên hệ khi cần xác nhận giấy tờ hay tham gia sinh hoạt khu dân cư.",
+      text: "Tổ dân phố là nơi tổ chức sinh hoạt cộng đồng ở khu dân cư: có chi bộ, Ban công tác Mặt trận, các hội, đoàn thể, và tổ trưởng do cử tri đại diện hộ gia đình bầu. Theo nghị quyết, hai chung cư không còn tổ dân phố riêng mà sinh hoạt chung với tổ dân phố xung quanh. Bài báo và tin của phường không nêu thay đổi gì về ban quản trị, quy chế hay phí quản lý vận hành của hai chung cư; website không suy luận thêm. Anh chị đang ở hoặc định mua căn hộ ở khu vực này có thể hỏi UBND phường hay ban quản lý tòa nhà xem tòa nhà thuộc tổ dân phố nào, tổ trưởng là ai, để tiện tham gia sinh hoạt khu dân cư và biết nơi liên hệ khi cần.",
     },
     {
       heading: "Bầu tổ trưởng tổ dân phố nhiệm kỳ 2025–2030",
@@ -63,7 +63,7 @@ export const article = {
       text: "Bản tin dự báo điểm 10 ngày DIEM-666 cùng thời điểm cho điểm Sơn Trà, đại diện phường Sơn Trà và phường An Hải, dự báo đêm 29/11 mưa khoảng 30 mm, ngày 30/11 khoảng 40 mm (xác suất mưa đều 90%); xác suất mưa ngày 01/12 là 75%, ngày 02/12 là 65%, nhiệt độ 21–26°C. Tổng lượng mưa dự báo cho điểm Sơn Trà từ 30/11 đến 09/12 là 120 mm; bản tin nhận định ngày 02–03/12 có mưa vài nơi đến rải rác, các ngày còn lại ngày nắng, chiều và đêm có mưa rào vài nơi, nhiệt độ tăng dần, cao nhất khoảng 30°C vào 07–09/12.",
     },
     {
-      text: "Tại cuộc họp trực tuyến do Phó Thủ tướng Hồ Quốc Dũng chủ trì sáng 30/11, TP Đà Nẵng báo cáo tính đến 8 giờ ngày 29/11 toàn thành phố có 43 vị trí, khu vực bị ngập, 2 vị trí sạt lở (Trà Vân, Phước Hiệp) và 3 khu vực bị cô lập; 5 vị trí ngập đã rút nước, 2 vị trí sạt lở cơ bản được khắc phục. Phó Chủ tịch UBND thành phố Trần Nam Hưng cho biết thành phố không có thiệt hại về người hay tài sản lớn. Sở Nông nghiệp và Môi trường báo cáo trong 24–48 giờ tới vẫn có thể mưa vừa, có nơi mưa to, phổ biến 30–70 mm; danh sách xã, phường còn nguy cơ ngập úng cục bộ gồm Thăng Điền, Thăng Trường, Tam Kỳ, Bàn Thạch, Hương Trà, Quảng Phú, Tam Xuân, Tam Anh, Núi Thành, không có Sơn Trà hay An Hải (Báo Đà Nẵng, Thanh Niên, 30/11/2026).",
+      text: "Tại cuộc họp trực tuyến do Phó Thủ tướng Hồ Quốc Dũng chủ trì sáng 30/11, TP Đà Nẵng báo cáo tính đến 8 giờ ngày 29/11 toàn thành phố có 43 vị trí, khu vực bị ngập, 2 vị trí sạt lở (Trà Vân, Phước Hiệp) và 3 khu vực bị cô lập; 5 vị trí ngập đã rút nước, 2 vị trí sạt lở cơ bản được khắc phục. Phó Chủ tịch UBND thành phố Trần Nam Hưng cho biết thành phố không có thiệt hại về người hay tài sản lớn. Sở Nông nghiệp và Môi trường báo cáo trong 24–48 giờ tới các xã, phường có mưa vừa, có nơi mưa to, mưa rất to và dông, phổ biến 30–70 mm, có nơi trên 100 mm (theo cách diễn đạt của báo). Danh sách xã, phường còn nguy cơ ngập úng cục bộ gồm Thăng Điền, Thăng Trường, Tam Kỳ, Bàn Thạch, Hương Trà, Quảng Phú, Tam Xuân, Tam Anh, Núi Thành, không có Sơn Trà hay An Hải (Báo Đà Nẵng, Thanh Niên, 30/11/2026).",
     },
     {
       text: "Về bán đảo Sơn Trà, hoạt động tham quan tạm dừng từ 15h30 ngày 10/11/2026 (VietNamNet, 10/11/2026); đến sáng 01/12, website chưa thấy báo chí đưa tin Ban Quản lý bán đảo có thông báo mới về việc mở lại. Anh chị nên theo dõi thông báo chính thức của Ban Quản lý trước khi lên bán đảo, nhất là sau nhiều ngày mưa.",
