@@ -29,7 +29,7 @@ export const article = {
       text: "Đồ họa dưới đây gom ba ý chính. Đồ họa tóm tắt do website thiết kế, không phải văn bản chính thức và không phải ảnh chụp.",
       image: "/images/news-son-tra-0112-body-tom-tat.webp",
       imageAlt:
-        "Đồ họa tóm tắt ba tin An Hải, Sơn Trà 27/11–01/12/2026: phường An Hải, HĐND phường thông qua nghị quyết sáp nhập tổ dân phố chung cư Azura vào An Nhơn 02, chung cư Monarchy vào An Trung 2, tỷ lệ đồng thuận khi lấy ý kiến 98,37% và 98,71%; ngày 29/11 bầu tổ trưởng tổ dân phố nhiệm kỳ 2025–2030, nhiều xã, phường ở Đà Nẵng tổ chức bầu, ở An Hải có các tổ An Cư 1, An Hòa 3, An Đồn 1, phường Sơn Trà có 41 tổ dân phố với tổ trưởng lâm thời từ 30/6/2026; thời tiết, mưa giảm từ chiều 30/11, điểm Sơn Trà đêm 29/11 khoảng 30 mm, ngày 30/11 khoảng 40 mm, từ 01/12 xác suất mưa giảm, toàn thành phố không có thiệt hại về người, điểm ngập, sạt lở chủ yếu ở phía nam.",
+        "Đồ họa tóm tắt ba tin An Hải, Sơn Trà 27/11–01/12/2026: phường An Hải, HĐND phường thông qua nghị quyết sáp nhập tổ dân phố chung cư Azura vào An Nhơn 02, chung cư Monarchy vào An Trung 2, tỷ lệ đồng thuận khi lấy ý kiến 98,37% và 98,71%; ngày 29/11 bầu tổ trưởng tổ dân phố nhiệm kỳ 2025–2030, nhiều xã, phường ở Đà Nẵng tổ chức bầu, ở An Hải có các tổ An Cư 1, An Hòa 3, An Đồn 1, phường Sơn Trà có 41 tổ dân phố với tổ trưởng lâm thời từ 30/6/2026; thời tiết, mưa giảm từ chiều 30/11, điểm Sơn Trà đêm 29/11 khoảng 30 mm, ngày 30/11 khoảng 40 mm, từ 01/12 xác suất mưa giảm, toàn thành phố không có thiệt hại về người, danh sách nơi còn nguy cơ ngập úng không có Sơn Trà, An Hải.",
     },
     {
       heading: "Phường An Hải sáp nhập hai tổ dân phố chung cư",
