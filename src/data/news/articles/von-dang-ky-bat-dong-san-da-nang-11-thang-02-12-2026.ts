@@ -62,7 +62,7 @@ export const article = {
         "Đồ họa tóm tắt do website thiết kế từ số liệu Thống kê Đà Nẵng theo VietnamPlus, Danang Fantasticity và Doanh nghiệp Việt Nam (01/12/2026). Không phải ảnh chụp.",
     },
     {
-      text: "Bối cảnh thị trường căn hộ: báo cáo tháng 10/2026 của DKRA, được Doanh nghiệp Việt Nam dẫn ngày 25/11/2026, ghi nhận nguồn cung căn hộ sơ cấp ở Đà Nẵng giảm 14% so với tháng trước, khoảng 92% là hàng tồn kho; lượng tiêu thụ giảm 22% so với tháng trước và 35% so với cùng kỳ; giá sơ cấp ổn định, giá thứ cấp giảm khoảng 2–3%. Nghĩa là trong cùng giai đoạn vốn đăng ký vào bất động sản tăng, sức mua căn hộ theo DKRA vẫn yếu.",
+      text: "Bối cảnh thị trường căn hộ: báo cáo tháng 10/2026 của DKRA, được Doanh nghiệp Việt Nam dẫn ngày 25/11/2026, ghi nhận nguồn cung căn hộ sơ cấp ở Đà Nẵng giảm 14% so với tháng trước, khoảng 92% là hàng tồn kho; lượng tiêu thụ giảm 22% so với tháng trước và 35% so với cùng kỳ; giá sơ cấp ổn định, giá thứ cấp giảm khoảng 2–3%. Nghĩa là vốn đăng ký vào bất động sản tăng không đồng nghĩa với sức mua căn hộ tăng: số liệu DKRA tháng 10 vẫn cho thấy lượng tiêu thụ giảm.",
       links: [
         {
           to: "/tin-tuc/hai-khu-do-thi-phia-tay-da-nang-can-ho-thang-10-20-11-2026",
