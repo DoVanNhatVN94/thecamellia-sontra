@@ -26,7 +26,7 @@ export const article = {
       text: "Ngày 01/12/2026, nhiều báo dẫn Báo cáo tình hình kinh tế – xã hội tháng 11 và 11 tháng năm 2026 của Thống kê thành phố Đà Nẵng. Hai nhóm số liệu liên quan đến người đang tìm hiểu nhà ở: vốn đầu tư đăng ký, nơi kinh doanh bất động sản chiếm phần lớn vốn cấp mới (BNEWS/TTXVN, VOV, 01/12/2026), và lượng khách tại cơ sở lưu trú (VietnamPlus, Danang Fantasticity, 01/12/2026).",
       image: "/images/news-bds-0212-body-tong-quan.webp",
       imageAlt:
-        "Đồ họa hai thẻ về vốn đăng ký vào Đà Nẵng 11 tháng năm 2026. Trong nước: gần 210,6 nghìn tỷ đồng đăng ký mới và tăng thêm, tăng 61,6%; 85 dự án cấp mới 116,5 nghìn tỷ đồng; 35 dự án điều chỉnh bổ sung gần 94,1 nghìn tỷ đồng; vốn điều chỉnh đóng góp 88,2% mức tăng; kinh doanh bất động sản khoảng 88,8 nghìn tỷ đồng, chiếm 76,2% vốn cấp mới. Nước ngoài: gần 1,1 tỷ USD, gấp hơn 3,1 lần cùng kỳ; 150 dự án cấp mới khoảng 881 triệu USD, chiếm 83,8%; kinh doanh bất động sản khoảng 568,6 triệu USD, chiếm 64,5% vốn cấp mới; 14 dự án chiếm 98,0% vốn cấp mới. Lưu ý: đây là vốn đăng ký, chưa phải vốn giải ngân; các nguồn không nêu tên dự án, vị trí, giá nhà và không nhắc phường Sơn Trà. Không phải ảnh chụp.",
+        "Đồ họa hai thẻ về vốn đăng ký vào Đà Nẵng 11 tháng năm 2026. Trong nước: gần 210,6 nghìn tỷ đồng đăng ký mới và tăng thêm, tăng 61,6%; 85 dự án cấp mới 116,5 nghìn tỷ đồng; 35 dự án điều chỉnh bổ sung gần 94,1 nghìn tỷ đồng sau khi bù trừ tăng, giảm; vốn điều chỉnh đóng góp 88,2% mức tăng; kinh doanh bất động sản khoảng 88,8 nghìn tỷ đồng, chiếm 76,2% vốn cấp mới. Nước ngoài: gần 1,1 tỷ USD, gấp hơn 3,1 lần cùng kỳ; 150 dự án cấp mới khoảng 881 triệu USD, chiếm 83,8%; kinh doanh bất động sản khoảng 568,6 triệu USD, chiếm 64,5% vốn cấp mới; 14 dự án chiếm 98,0% vốn cấp mới. Lưu ý: đây là vốn đăng ký, chưa phải vốn giải ngân; các bài nguồn về vốn không nêu tên dự án, vị trí và không nhắc phường Sơn Trà. Không phải ảnh chụp.",
       imageCaption:
         "Đồ họa tóm tắt do website thiết kế từ số liệu Thống kê Đà Nẵng theo BNEWS/TTXVN và VOV (01/12/2026). Không phải ảnh chụp.",
     },
@@ -44,7 +44,7 @@ export const article = {
     },
     {
       heading: "Vốn trong nước gần 210,6 nghìn tỷ đồng, phần lớn mức tăng đến từ vốn điều chỉnh",
-      text: "Cũng theo bài BNEWS/TTXVN, tổng vốn đầu tư trong nước đăng ký mới và tăng thêm 11 tháng đạt gần 210,6 nghìn tỷ đồng, tăng 61,6%. Có 85 dự án cấp mới với 116,5 nghìn tỷ đồng (tăng 6,3% về số dự án, 8,8% về vốn) và 35 dự án điều chỉnh vốn, bổ sung gần 94,1 nghìn tỷ đồng, tăng 303,8%. Vốn điều chỉnh tăng thêm khoảng 70,8 nghìn tỷ đồng so với cùng kỳ, đóng góp 88,2% mức tăng tổng vốn. Trong vốn cấp mới, kinh doanh bất động sản đạt khoảng 88,8 nghìn tỷ đồng, chiếm 76,2%; xây dựng gần 14,9 nghìn tỷ đồng; sản xuất và phân phối điện, khí đốt, nước nóng, hơi nước và điều hòa không khí 4,3 nghìn tỷ đồng. Ba ngành này chiếm 92,7% vốn đăng ký mới; theo danh mục dự án, vốn chủ yếu dành cho khu đô thị, nhà ở, hạ tầng khu công nghiệp, khu chức năng và công trình hạ tầng hàng không, năng lượng.",
+      text: "Cũng theo bài BNEWS/TTXVN, tổng vốn đầu tư trong nước đăng ký mới và tăng thêm 11 tháng đạt gần 210,6 nghìn tỷ đồng, tăng 61,6%. Có 85 dự án cấp mới với 116,5 nghìn tỷ đồng (tăng 6,3% về số dự án, 8,8% về vốn) và 35 dự án điều chỉnh vốn, bổ sung gần 94,1 nghìn tỷ đồng sau khi bù trừ tăng, giảm, tăng 303,8%. Vốn điều chỉnh tăng thêm khoảng 70,8 nghìn tỷ đồng so với cùng kỳ, đóng góp 88,2% mức tăng tổng vốn. Trong vốn cấp mới, kinh doanh bất động sản đạt khoảng 88,8 nghìn tỷ đồng, chiếm 76,2%; xây dựng gần 14,9 nghìn tỷ đồng; sản xuất và phân phối điện, khí đốt, nước nóng, hơi nước và điều hòa không khí 4,3 nghìn tỷ đồng. Ba ngành này chiếm 92,7% vốn đăng ký mới; theo danh mục dự án, vốn chủ yếu dành cho khu đô thị, nhà ở, hạ tầng khu công nghiệp, khu chức năng và công trình hạ tầng hàng không, năng lượng.",
       links: [
         {
           to: "/tin-tuc/fdi-da-nang-10-thang-2026-khu-cong-nghiep-wha-vsip",
@@ -62,7 +62,7 @@ export const article = {
         "Đồ họa tóm tắt do website thiết kế từ số liệu Thống kê Đà Nẵng theo VietnamPlus, Danang Fantasticity và Doanh nghiệp Việt Nam (01/12/2026). Không phải ảnh chụp.",
     },
     {
-      text: "Bối cảnh thị trường căn hộ: báo cáo tháng 10/2026 của DKRA, được Doanh nghiệp Việt Nam dẫn ngày 25/11/2026, ghi nhận nguồn cung căn hộ sơ cấp ở Đà Nẵng giảm 14% so với tháng trước, khoảng 92% là hàng tồn kho; lượng tiêu thụ giảm 22% so với tháng trước và 35% so với cùng kỳ; giá sơ cấp ổn định, giá thứ cấp giảm khoảng 2–3%. Nghĩa là vốn đăng ký vào bất động sản tăng không đồng nghĩa với sức mua căn hộ tăng: số liệu DKRA tháng 10 vẫn cho thấy lượng tiêu thụ giảm.",
+      text: "Bối cảnh thị trường căn hộ: báo cáo tháng 10/2026 của DKRA, được Doanh nghiệp Việt Nam dẫn ngày 25/11/2026, ghi nhận nguồn cung căn hộ sơ cấp ở Đà Nẵng giảm 14% so với tháng trước, khoảng 92% là hàng tồn kho; lượng tiêu thụ giảm 22% so với tháng trước và 35% so với cùng kỳ; giá sơ cấp ổn định, giá thứ cấp giảm khoảng 2–3%. Cần đọc thận trọng: vốn đăng ký lớn vào ngành bất động sản không đồng nghĩa với sức mua căn hộ tăng. Đây là nhận xét của website, không phải của Thống kê hay DKRA; số DKRA là của tháng 10 và chỉ nói về căn hộ sơ cấp, trong đó lượng tiêu thụ giảm 22% so với tháng trước.",
       links: [
         {
           to: "/tin-tuc/hai-khu-do-thi-phia-tay-da-nang-can-ho-thang-10-20-11-2026",
@@ -72,7 +72,7 @@ export const article = {
     },
     {
       heading: "Người mua nhà nên đọc các số liệu này thế nào",
-      text: "Thứ nhất, đây là vốn đăng ký, không phải vốn đã giải ngân, càng không phải số nhà đã xây xong; các bài nguồn không nêu vốn FDI thực hiện. Thứ hai, vốn FDI cấp mới tập trung vào ít dự án: 14 dự án chiếm 98,0% vốn mới, và các nguồn không nêu tên dự án hay vị trí, nên không thể suy ra khu vực nào được hưởng lợi. Thứ ba, phần lớn mức tăng vốn trong nước đến từ vốn điều chỉnh của dự án đã có (88,2%), không phải từ dự án mới. Thứ tư, lượt khách lưu trú tăng nhưng doanh thu lưu trú tháng 11 giảm nhẹ so với tháng trước; số liệu này không nói về giá thuê hay công suất căn hộ cho thuê. Các nguồn không nêu giá nhà và không nhắc phường Sơn Trà.",
+      text: "Thứ nhất, đây là vốn đăng ký, không phải vốn đã giải ngân, càng không phải số nhà đã xây xong; các bài nguồn dùng trong bài này không nêu vốn FDI thực hiện. Thứ hai, vốn FDI cấp mới tập trung vào ít dự án: 14 dự án chiếm 98,0% vốn mới, và các bài nguồn về vốn không nêu tên dự án hay vị trí, nên không thể suy ra khu vực nào được hưởng lợi. Thứ ba, phần lớn mức tăng vốn trong nước đến từ vốn điều chỉnh của dự án đã có (88,2%), không phải từ dự án mới. Thứ tư, lượt khách lưu trú tăng nhưng doanh thu lưu trú tháng 11 giảm nhẹ so với tháng trước; số liệu này không nói về giá thuê hay công suất căn hộ cho thuê. Các bài nguồn về vốn và lượt khách không nêu giá nhà và không nhắc phường Sơn Trà; riêng giá căn hộ chỉ có số DKRA tháng 10 nêu ở trên.",
     },
     {
       text: "Khi được giới thiệu một căn hộ với lý do «vốn đầu tư đổ về» hay «khách du lịch tăng», anh chị có thể hỏi lại: dự án cụ thể nào, ở đâu, đã giải ngân và thi công đến đâu; căn hộ đã đủ điều kiện bán nhà ở hình thành trong tương lai chưa; giấy tờ là sổ hồng sở hữu lâu dài hay có thời hạn; nếu định cho thuê, giá thuê thực tế quanh đó là bao nhiêu. Nên tính dòng tiền theo nhu cầu ở của gia đình và khả năng trả nợ trước, rồi mới đến kỳ vọng thị trường.",
@@ -105,7 +105,7 @@ export const article = {
     },
     {
       heading: "Có phải 568,6 triệu USD vốn ngoại đã đổ vào nhà ở Đà Nẵng?",
-      text: "Không thể nói vậy. Theo Thống kê Đà Nẵng (BNEWS/TTXVN, 01/12/2026), 568,6 triệu USD là vốn đăng ký của các dự án FDI cấp mới thuộc ngành kinh doanh bất động sản trong 11 tháng. Vốn đăng ký chưa phải vốn giải ngân, và các nguồn không nêu đó là dự án nhà ở, khu đô thị hay loại hình nào.",
+      text: "Không thể nói vậy. Theo Thống kê Đà Nẵng (BNEWS/TTXVN, 01/12/2026), 568,6 triệu USD là vốn đăng ký của các dự án FDI cấp mới thuộc ngành kinh doanh bất động sản trong 11 tháng. Vốn đăng ký chưa phải vốn giải ngân. Bài BNEWS/TTXVN chỉ nói chung rằng vốn cấp mới tập trung vào phát triển đô thị, hạ tầng khu công nghiệp, khu chức năng và công nghiệp chế biến, chế tạo; các nguồn không tách riêng 568,6 triệu USD theo loại dự án, nên không biết bao nhiêu trong đó là nhà ở.",
     },
     {
       heading: "Vì sao vốn FDI tăng mạnh như vậy?",
@@ -117,15 +117,15 @@ export const article = {
     },
     {
       heading: "Các số liệu này có nhắc phường Sơn Trà không?",
-      text: "Không. Các bài nguồn nói về toàn thành phố Đà Nẵng, không nêu tên dự án, vị trí hay phường cụ thể.",
+      text: "Không. Các bài nguồn về vốn và lượt khách nói về toàn thành phố Đà Nẵng, không nêu tên dự án, vị trí hay phường cụ thể.",
     },
     {
       heading: "Tin này có làm giá nhà Đà Nẵng thay đổi không?",
-      text: "Các nguồn không nói. Bài không kết luận giá nhà tăng hay giảm.",
+      text: "Các nguồn về vốn đăng ký và lượt khách không nói về giá nhà. DKRA tháng 10 ghi giá thứ cấp căn hộ giảm khoảng 2–3% so với tháng trước (đã nêu ở trên). Bài không kết luận giá nhà tăng hay giảm.",
     },
     {
       heading: "Lưu ý",
-      text: "Thông tin tổng hợp từ báo chí, mang tính tham khảo, không phải văn bản của UBND TP Đà Nẵng hay Thống kê Đà Nẵng, và không phải thông cáo của The Camellia Sơn Trà. Các con số là số ước tính, vốn đăng ký, có thể được điều chỉnh. Bài không cam kết lợi nhuận. Nguồn: BNEWS/TTXVN (Anh Dũng), 16:23 01/12/2026 — https://bnews.vn/da-nang-thu-hut-gan-1-1-ty-usd-von-fdi-trong-11-thang-nam-2026/446343.html; VOV (tiếng Anh), 18:28 01/12/2026 — https://english.vov.vn/en/economy/da-nangs-fdi-inflows-surge-more-than-threefold-in-11-months-post1354756.vov; VietnamPlus, 16:05 01/12/2026 — https://www.vietnamplus.vn/du-lich-da-nang-khoi-sac-ky-vong-but-toc-tu-chuoi-su-kien-cuoi-nam-post1151679.vnp; Danang Fantasticity (Cổng thông tin du lịch TP Đà Nẵng), 01/12/2026 — https://danangfantasticity.com/en/tin-tuc/da-nang-don-hon-1834-trieu-luot-khach-tai-co-so-luu-tru-sau-11-thang-nam-2026; Doanh nghiệp Việt Nam, 20:40 01/12/2026 — https://doanhnghiepvn.vn/kinh-te/dich-vu-an-uong-chiem-ty-trong-chu-yeu-trong-tong-doanh-thu-du-lich-da-nang/20261201050947211; bối cảnh DKRA tháng 10/2026: Doanh nghiệp Việt Nam, 09:33 25/11/2026 — https://doanhnghiepvn.vn/kinh-te/da-nang-gia-thu-cap-dat-nen-can-ho-nha-pho-va-biet-thu-giam-2-5/20261125072819878.",
+      text: "Thông tin tổng hợp từ báo chí, mang tính tham khảo, không phải văn bản của UBND TP Đà Nẵng hay Thống kê Đà Nẵng, và không phải thông cáo của The Camellia Sơn Trà. Các con số là số ước tính, vốn đăng ký, có thể được điều chỉnh. Bài không cam kết lợi nhuận. Nguồn: BNEWS/TTXVN (Anh Dũng), 16:23 01/12/2026 — https://bnews.vn/da-nang-thu-hut-gan-1-1-ty-usd-von-fdi-trong-11-thang-nam-2026/446343.html; VOV (tiếng Anh), 18:28 01/12/2026 — https://english.vov.vn/en/economy/da-nangs-fdi-inflows-surge-more-than-threefold-in-11-months-post1354756.vov; VietnamPlus, 16:05 01/12/2026 — https://www.vietnamplus.vn/du-lich-da-nang-khoi-sac-ky-vong-but-toc-tu-chuoi-su-kien-cuoi-nam-post1151679.vnp; Danang Fantasticity (Cổng thông tin du lịch TP Đà Nẵng), 01/12/2026 (không ghi giờ) — https://danangfantasticity.com/en/tin-tuc/da-nang-don-hon-1834-trieu-luot-khach-tai-co-so-luu-tru-sau-11-thang-nam-2026; Doanh nghiệp Việt Nam, 20:40 01/12/2026 — https://doanhnghiepvn.vn/kinh-te/dich-vu-an-uong-chiem-ty-trong-chu-yeu-trong-tong-doanh-thu-du-lich-da-nang/20261201050947211; bối cảnh DKRA tháng 10/2026: Doanh nghiệp Việt Nam, 09:33 25/11/2026 — https://doanhnghiepvn.vn/kinh-te/da-nang-gia-thu-cap-dat-nen-can-ho-nha-pho-va-biet-thu-giam-2-5/20261125072819878.",
     },
   ],
 } satisfies NewsArticle;
