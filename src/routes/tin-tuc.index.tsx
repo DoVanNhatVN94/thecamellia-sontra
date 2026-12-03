@@ -1,17 +1,84 @@
 import { Link, createFileRoute } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
 import { Reveal } from "@/components/motion/reveal";
 import { PageHero } from "@/components/sections/hero";
+import { Button } from "@/components/ui/button";
 import { NEWS_CARDS } from "@/data/news/cards";
 import { SmartImg } from "@/lib/image-src";
-import { PAGES, pageHead } from "@/lib/seo";
+import { NEWS_PAGE_SIZE, newsNextPage, newsVisibleCount, parseNewsPage } from "@/lib/news-list";
+import { PAGES, absUrl, pageHead } from "@/lib/seo";
+
+type NewsSearch = {
+  page?: number;
+};
 
 export const Route = createFileRoute("/tin-tuc/")({
-  head: () => pageHead(PAGES.news),
+  validateSearch: (search: Record<string, unknown>): NewsSearch => {
+    const page = parseNewsPage(search.page);
+    return page > 1 ? { page } : {};
+  },
+  head: ({ match }) => {
+    const base = pageHead(PAGES.news);
+    const page = parseNewsPage(match.search.page);
+    const last = Math.max(1, Math.ceil(NEWS_CARDS.length / NEWS_PAGE_SIZE));
+    const links = [...(base.links ?? [])];
+    if (page > 1) {
+      const prev = page === 2 ? "/tin-tuc" : `/tin-tuc?page=${page - 1}`;
+      links.push({ rel: "prev", href: absUrl(prev) });
+    }
+    if (page < last) {
+      links.push({ rel: "next", href: absUrl(`/tin-tuc?page=${page + 1}`) });
+    }
+    return { ...base, links };
+  },
   component: NewsIndex,
 });
 
 function NewsIndex() {
+  const navigate = Route.useNavigate();
+  const search = Route.useSearch();
+  const page = parseNewsPage(search.page);
+  const total = NEWS_CARDS.length;
+  const minVisible = newsVisibleCount(page, total);
+  const [loaded, setLoaded] = useState(minVisible);
+  const visibleCount = Math.max(loaded, minVisible);
+  const visible = NEWS_CARDS.slice(0, visibleCount);
+  const nextPage = newsNextPage(visibleCount, total);
+  const sentinelRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    setLoaded((current) => Math.max(current, minVisible));
+  }, [minVisible]);
+
+  useEffect(() => {
+    const implied = Math.ceil(visibleCount / NEWS_PAGE_SIZE);
+    if (implied > page) {
+      void navigate({
+        search: implied > 1 ? { page: implied } : {},
+        replace: true,
+        resetScroll: false,
+      });
+    }
+  }, [navigate, page, visibleCount]);
+
+  useEffect(() => {
+    const el = sentinelRef.current;
+    if (!el || visibleCount >= total || typeof IntersectionObserver === "undefined") {
+      return;
+    }
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        if (entry?.isIntersecting) {
+          setLoaded((current) => Math.min(current + NEWS_PAGE_SIZE, total));
+        }
+      },
+      { rootMargin: "320px 0px" },
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, [total, visibleCount]);
+
   return (
     <>
       <PageHero
@@ -25,8 +92,8 @@ function NewsIndex() {
       <section className="bg-cream">
         <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
           <div className="grid gap-6 md:grid-cols-2">
-            {NEWS_CARDS.map((n, i) => (
-              <Reveal key={n.slug} delay={i * 80}>
+            {visible.map((n, i) => (
+              <Reveal key={n.slug} delay={(i % NEWS_PAGE_SIZE) * 80}>
                 <Link
                   to="/tin-tuc/$slug"
                   params={{ slug: n.slug }}
@@ -56,6 +123,16 @@ function NewsIndex() {
               </Reveal>
             ))}
           </div>
+          {nextPage ? (
+            <div className="mt-10 flex flex-col items-center gap-4">
+              <div ref={sentinelRef} aria-hidden="true" className="h-px w-full" />
+              <Button variant="outline" size="lg" asChild>
+                <Link to="/tin-tuc" search={{ page: nextPage }} resetScroll={false}>
+                  Xem thêm
+                </Link>
+              </Button>
+            </div>
+          ) : null}
         </div>
       </section>
     </>

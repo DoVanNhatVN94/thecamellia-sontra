@@ -9,7 +9,7 @@ import { TourEmbed } from "@/components/media/tour-embed";
 import { Reveal } from "@/components/motion/reveal";
 import { Button } from "@/components/ui/button";
 import { SmartImg } from "@/lib/image-src";
-import { NEWS_CARDS } from "@/data/news/cards";
+import { NEWS_LATEST } from "@/data/news/latest";
 import {
   AMENITY_LAYERS,
   DISTANCES,
@@ -607,12 +607,12 @@ export function NewsPreview() {
               <h2 className="mt-3 font-display text-3xl sm:text-4xl">Cập nhật dự án</h2>
             </div>
             <Button variant="outline" asChild>
-              <Link to="/tin-tuc">Tất cả bài viết</Link>
+              <Link to="/tin-tuc">Xem tất cả</Link>
             </Button>
           </div>
         </Reveal>
         <div className="mt-10 grid gap-4 md:grid-cols-3">
-          {NEWS_CARDS.map((n, i) => (
+          {NEWS_LATEST.map((n, i) => (
             <Reveal key={n.slug} delay={i * 80}>
               <Link
                 to="/tin-tuc/$slug"
