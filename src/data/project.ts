@@ -242,7 +242,7 @@ export const NAV = [
   { href: "/tien-ich", label: "Tiện ích", to: "/tien-ich" },
   { href: "/can-ho", label: "Căn hộ", to: "/can-ho" },
   { href: "/kham-pha", label: "Tour 360", to: "/kham-pha" },
-  { href: "/#chinh-sach", label: "Chính sách", to: "/" },
+  { href: "/chinh-sach-ban-hang", label: "Chính sách", to: "/chinh-sach-ban-hang" },
   { href: "/tin-tuc", label: "Tin tức", to: "/tin-tuc" },
   { href: "/lien-he", label: "Liên hệ", to: "/lien-he" },
 ] as const;

@@ -19,7 +19,6 @@ import {
   UnderstandSection,
   UnitsPreview,
 } from "@/components/sections/home-sections";
-import { PriceCalculatorSection } from "@/components/sections/price-calculator";
 import { SalesPlansSection } from "@/components/sections/sales-plans";
 import { PAGES, pageHead } from "@/lib/seo";
 
@@ -60,7 +59,6 @@ function Home() {
       <UnitsPreview />
       <PolicySection />
       <SalesPlansSection />
-      <PriceCalculatorSection />
       <LegalSection />
       <FaqSection />
       <NewsPreview />

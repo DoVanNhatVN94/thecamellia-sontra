@@ -494,7 +494,7 @@ export function PolicySection() {
               <a href={copy.ctaHref}>{copy.cta}</a>
             </Button>
             <Button size="lg" variant="outline" asChild>
-              <a href="#tinh-gia">Tính giá & lịch thanh toán</a>
+              <a href="/chinh-sach-ban-hang#tinh-gia">Tính giá & lịch thanh toán →</a>
             </Button>
           </div>
         </Reveal>

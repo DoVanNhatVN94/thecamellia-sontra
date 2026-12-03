@@ -236,6 +236,14 @@ export const PAGES = {
     path: "/lien-he",
     keywords: "liên hệ The Camellia, hotline The Camellia Sơn Trà, đăng ký bảng giá căn hộ Sơn Trà",
   },
+  salesPolicy: {
+    title: "Chính sách bán hàng & tính giá The Camellia Sơn Trà",
+    description:
+      "Chính sách bán hàng The Camellia Sơn Trà: HTLS, thanh toán chuẩn, TTS 95% và thảnh thơi. Tính giá và lịch thanh toán theo từng căn, mang tính tham khảo.",
+    path: "/chinh-sach-ban-hang",
+    keywords:
+      "chính sách bán hàng The Camellia, tính giá The Camellia Sơn Trà, lịch thanh toán căn hộ Sơn Trà, HTLS The Camellia",
+  },
   factSheet: {
     title: "Giới thiệu The Camellia Sơn Trà | Fact sheet",
     description:
