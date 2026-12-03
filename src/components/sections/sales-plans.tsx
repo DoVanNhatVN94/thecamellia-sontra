@@ -280,10 +280,10 @@ export function SalesPlansSection() {
         <p className="mt-6 text-sm leading-relaxed text-muted">{meta.disclaimer}</p>
         <p className="mt-3 text-sm leading-relaxed">
           <a
-            href="#tinh-gia"
+            href="/chinh-sach-ban-hang#tinh-gia"
             className="font-medium text-terracotta underline decoration-terracotta/40 underline-offset-4"
           >
-            Tính giá & lịch thanh toán
+            Tính giá & lịch thanh toán →
           </a>
         </p>
       </div>

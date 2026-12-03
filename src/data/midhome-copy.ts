@@ -24,7 +24,7 @@ export const MIDHOME_COPY = {
     headline: "Linh hoạt dòng tiền",
     sub: "Nhiều phương án HTLS và chiết khấu — xem chi tiết bên dưới.",
     cta: "Xem chính sách bán hàng",
-    ctaHref: "#chinh-sach-ban-hang",
+    ctaHref: "/chinh-sach-ban-hang",
   },
   legal: {
     kicker: "Giá trị tạo niềm tin",

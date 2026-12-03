@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as CanHoRouteImport } from './routes/can-ho'
+import { Route as ChinhSachBanHangRouteImport } from './routes/chinh-sach-ban-hang'
 import { Route as GioiThieuRouteImport } from './routes/gioi-thieu'
 import { Route as KhamPhaRouteImport } from './routes/kham-pha'
 import { Route as LienHeRouteImport } from './routes/lien-he'
@@ -29,6 +30,11 @@ const IndexRoute = IndexRouteImport.update({
 const CanHoRoute = CanHoRouteImport.update({
   id: '/can-ho',
   path: '/can-ho',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ChinhSachBanHangRoute = ChinhSachBanHangRouteImport.update({
+  id: '/chinh-sach-ban-hang',
+  path: '/chinh-sach-ban-hang',
   getParentRoute: () => rootRouteImport,
 } as any)
 const GioiThieuRoute = GioiThieuRouteImport.update({
@@ -80,6 +86,7 @@ const TinTucSlugRoute = TinTucSlugRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/can-ho': typeof CanHoRoute
+  '/chinh-sach-ban-hang': typeof ChinhSachBanHangRoute
   '/gioi-thieu': typeof GioiThieuRoute
   '/kham-pha': typeof KhamPhaRoute
   '/lien-he': typeof LienHeRoute
@@ -93,6 +100,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/can-ho': typeof CanHoRoute
+  '/chinh-sach-ban-hang': typeof ChinhSachBanHangRoute
   '/gioi-thieu': typeof GioiThieuRoute
   '/kham-pha': typeof KhamPhaRoute
   '/lien-he': typeof LienHeRoute
@@ -106,6 +114,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/can-ho': typeof CanHoRoute
+  '/chinh-sach-ban-hang': typeof ChinhSachBanHangRoute
   '/gioi-thieu': typeof GioiThieuRoute
   '/kham-pha': typeof KhamPhaRoute
   '/lien-he': typeof LienHeRoute
@@ -121,6 +130,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/can-ho'
+    | '/chinh-sach-ban-hang'
     | '/gioi-thieu'
     | '/kham-pha'
     | '/lien-he'
@@ -134,6 +144,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/can-ho'
+    | '/chinh-sach-ban-hang'
     | '/gioi-thieu'
     | '/kham-pha'
     | '/lien-he'
@@ -146,6 +157,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/can-ho'
+    | '/chinh-sach-ban-hang'
     | '/gioi-thieu'
     | '/kham-pha'
     | '/lien-he'
@@ -160,6 +172,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CanHoRoute: typeof CanHoRoute
+  ChinhSachBanHangRoute: typeof ChinhSachBanHangRoute
   GioiThieuRoute: typeof GioiThieuRoute
   KhamPhaRoute: typeof KhamPhaRoute
   LienHeRoute: typeof LienHeRoute
@@ -183,6 +196,13 @@ declare module '@tanstack/react-router' {
       path: '/can-ho'
       fullPath: '/can-ho'
       preLoaderRoute: typeof CanHoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/chinh-sach-ban-hang': {
+      id: '/chinh-sach-ban-hang'
+      path: '/chinh-sach-ban-hang'
+      fullPath: '/chinh-sach-ban-hang'
+      preLoaderRoute: typeof ChinhSachBanHangRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/gioi-thieu': {
@@ -267,6 +287,7 @@ const TinTucRouteWithChildren =
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CanHoRoute: CanHoRoute,
+  ChinhSachBanHangRoute: ChinhSachBanHangRoute,
   GioiThieuRoute: GioiThieuRoute,
   KhamPhaRoute: KhamPhaRoute,
   LienHeRoute: LienHeRoute,
