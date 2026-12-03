@@ -581,15 +581,7 @@ export function PriceCalculatorSection() {
                   ) : null}
                 </div>
 
-                <div className="mx-4 mb-5 rounded-lg border border-terracotta/40 bg-paper px-4 py-3 text-sm leading-relaxed sm:mx-6">
-                  <p className="font-medium">Chỉ mang tính chất tham khảo</p>
-                  <p className="mt-1 text-muted">
-                    Mọi kết quả chỉ mang tính chất tham khảo. Giá và chính sách theo công bố chính
-                    thức của chủ đầu tư từng thời điểm.
-                  </p>
-                </div>
-
-                <div className="border-t border-stone px-4 py-5 sm:px-6">
+                <div className="print-hide border-t border-stone px-4 py-5 sm:px-6">
                   <p className="text-xs tracking-[0.16em] uppercase text-muted">Lịch thanh toán</p>
                   <ol className="mt-4">
                     {groups.map((group, index) => {
@@ -630,9 +622,13 @@ export function PriceCalculatorSection() {
                       );
                     })}
                   </ol>
+                  <div className="mt-1 flex items-baseline justify-between gap-3 border-t border-stone pt-4 text-sm">
+                    <span className="font-medium">Tổng cộng</span>
+                    <span className="font-num">{formatVnd(finiteQuote.paid)}</span>
+                  </div>
                 </div>
 
-                <div className="overflow-x-auto border-t border-stone">
+                <div className="print-only overflow-x-auto border-t border-stone">
                   <table className="w-full min-w-[40rem] text-left text-sm">
                     <caption className="sr-only">
                       Các đợt thanh toán của {finiteQuote.policy.sheetName}
