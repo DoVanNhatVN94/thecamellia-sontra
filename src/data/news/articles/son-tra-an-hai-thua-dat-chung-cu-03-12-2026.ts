@@ -105,7 +105,7 @@ export const article = {
     },
     {
       heading: "Phường An Hải có phát triển kinh tế đêm không?",
-      text: "Tại hội nghị sáng 02/12/2026, lãnh đạo thành phố đề nghị An Hải phát huy lợi thế ven biển, ven sông Hàn để phát triển thương mại, dịch vụ, du lịch và kinh tế đêm theo hướng bền vững; UBND phường đang hoàn thiện phương án xây dựng Phố đêm. Tin của phường chưa nêu vị trí, quy mô hay thời điểm.",
+      text: "Tại hội nghị sáng 02/12/2026, lãnh đạo thành phố đề nghị An Hải phát huy lợi thế ven biển, ven sông Hàn để phát triển thương mại, dịch vụ, du lịch và kinh tế đêm theo hướng bền vững; trong các nhiệm vụ thời gian tới, UBND phường An Hải nêu việc hoàn thiện phương án xây dựng Phố đêm (kinh tế đêm). Tin của phường chưa nêu vị trí, quy mô hay thời điểm.",
     },
     {
       heading: "Lưu ý",
