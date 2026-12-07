@@ -8,7 +8,7 @@ export const article = {
   excerpt:
     "Sáng 05/12/2026, báo cáo tại buổi làm việc của Ban Đô thị HĐND TP Đà Nẵng cho biết thành phố đã xử lý hoàn thành 1.990/2.035 trường hợp tồn đọng thuộc Kết luận 77 và Nghị quyết 170 (97,8%), tháo gỡ 253/360 trường hợp thuộc Nghị quyết 29. Ngày 04/12, UBND thành phố ban hành Kế hoạch 618/KH-UBND chống ùn tắc giao thông, phấn đấu ít nhất 1 tuyến đường sắt đô thị vận hành trước năm 2035. Bài đọc cho người mua nhà, không kết luận giá.",
   description:
-    "Báo Đà Nẵng 05/12/2026: Đà Nẵng xử lý hoàn thành 1.990/2.035 trường hợp tồn đọng thuộc Kết luận 77-KL/TW, Nghị quyết 170/2024/QH15 (97,8%, vốn khoảng 462.634 tỷ đồng, khoảng 4.948 ha); tháo gỡ 253/360 trường hợp thuộc Nghị quyết 29/2026/QH16; thu từ đất năm 2026 ước trên 26.600 tỷ đồng. Kế hoạch 618/KH-UBND ngày 04/12/2026 chống ùn tắc: ít nhất 5 bãi đỗ xe, phấn đấu 1 tuyến MRT/LRT vận hành trước 2035. Bài không kết luận giá nhà.",
+    "Báo Đà Nẵng 05/12/2026: xử lý hoàn thành 1.990/2.035 trường hợp tồn đọng (97,8%), tháo gỡ 253/360 trường hợp theo Nghị quyết 29; Kế hoạch 618/KH-UBND chống ùn tắc. Bài không kết luận giá nhà.",
   image: "/images/news-bds-0712-og.jpg",
   imageAlt:
     "Ảnh minh họa tạo bằng AI: nhìn từ trên cao một khu đất ven biển đang xây dựng với ba tòa nhà bê tông đang lên tầng phủ lưới xanh, nhiều cần cẩu tháp màu vàng, một máy xúc và bãi móng cốt thép; bên phải là đại lộ nhiều làn xe có dải cây xanh dẫn tới một vòng xuyến, xa hơn là thành phố, bãi biển, dòng sông có cây cầu và dãy núi xanh. Không phải ảnh chụp dự án hay tuyến đường nêu trong bài.",
@@ -49,12 +49,12 @@ export const article = {
       ],
     },
     {
-      heading: "Số liệu lệch giữa các thời điểm",
-      text: "Tiêu đề bài Báo Đà Nẵng dùng chữ «dự án», còn thân bài dùng chữ «trường hợp». Trước đó, Tuổi Trẻ (12:55 01/11/2026), dẫn Sở Tài chính, ghi Đà Nẵng đã tháo gỡ 1.986/2.035 dự án, cơ sở nhà đất (97,6%); với Nghị quyết 29, thành phố công bố danh mục 356 dự án, khu đất, lũy kế đến tháng 9/2026 có 206 dự án, khu đất được tháo gỡ, và thành phố phấn đấu hoàn thành phần còn lại vào hết quý 3/2027. Bài này dùng số mới nhất của Báo Đà Nẵng ngày 05/12 (1.990/2.035; 253/360) và ghi số cũ để người đọc đối chiếu. Báo Đà Nẵng không nêu ngày chốt số liệu, chỉ ghi «đến thời điểm báo cáo».",
+      heading: "Số liệu khác nhau giữa hai bài báo",
+      text: "Tiêu đề bài Báo Đà Nẵng dùng chữ «dự án», còn thân bài dùng chữ «trường hợp». Trước đó, Tuổi Trẻ (12:55 01/11/2026), dẫn Sở Tài chính, ghi Đà Nẵng đã tháo gỡ 1.986/2.035 dự án, cơ sở nhà đất (97,6%); với Nghị quyết 29, thành phố công bố danh mục 356 dự án, khu đất, lũy kế đến tháng 9/2026 có 206 dự án, khu đất được tháo gỡ, và thành phố phấn đấu hoàn thành phần còn lại vào hết quý 3/2027. Hai bài đăng cách nhau hơn một tháng (01/11 và 05/12/2026) và dùng cách gọi khác nhau («dự án, cơ sở nhà đất», «danh mục 356 dự án, khu đất» ở Tuổi Trẻ; «trường hợp», «360 dự án đủ điều kiện áp dụng cơ chế» ở Báo Đà Nẵng). Bài này dùng số của Báo Đà Nẵng ngày 05/12 (1.990/2.035; 253/360) và ghi số của Tuổi Trẻ để người đọc đối chiếu. Báo Đà Nẵng không nêu ngày chốt số liệu; với Nghị quyết 29 bài chỉ ghi «đến thời điểm báo cáo».",
     },
     {
       heading: "Thu từ đất năm 2026 ước trên 26.600 tỷ đồng",
-      text: "Cũng theo Báo Đà Nẵng (05/12/2026), thu ngân sách từ đất năm 2026 ước đạt trên 26.600 tỷ đồng, bằng 166% dự toán (16.000 tỷ đồng). Công tác đấu giá, khai thác quỹ đất đạt khoảng 2.788,7 tỷ đồng, trong đó riêng Dự án Tổ hợp công trình phục vụ Lễ hội pháo hoa quốc tế Đà Nẵng trúng đấu giá 1.752,7 tỷ đồng; thành phố đang chuẩn bị đấu giá 36 khu đất với giá trị dự kiến khoảng 5.374 tỷ đồng. Tại hội nghị Thành ủy sáng 04/12, đại diện Thuế thành phố cho rằng dù tổng thu ngân sách năm 2026 gần 91.000 tỷ đồng, cơ cấu nguồn thu vẫn tiềm ẩn yếu tố thiếu bền vững khi các khoản thu từ đất chiếm tới 34% tổng thu nội địa, trong bối cảnh dự toán thu tiền sử dụng đất năm 2027 được giao thấp hơn (Báo Đà Nẵng, 11:38 04/12/2026; bài không nêu mức dự toán 2027). Các bài nguồn không nêu danh sách hay vị trí 36 khu đất sắp đấu giá.",
+      text: "Cũng theo Báo Đà Nẵng (05/12/2026), thu ngân sách từ đất năm 2026 ước đạt trên 26.600 tỷ đồng, bằng 166% dự toán (16.000 tỷ đồng). Công tác đấu giá, khai thác quỹ đất đạt khoảng 2.788,7 tỷ đồng, trong đó riêng Dự án Tổ hợp công trình phục vụ Lễ hội pháo hoa quốc tế Đà Nẵng trúng đấu giá 1.752,7 tỷ đồng; thành phố đang chuẩn bị đấu giá 36 khu đất với giá trị dự kiến khoảng 5.374 tỷ đồng. Tại hội nghị Thành ủy sáng 04/12, đại diện Thuế thành phố cho rằng dù tổng thu ngân sách năm 2026 gần 91.000 tỷ đồng, cơ cấu nguồn thu vẫn tiềm ẩn yếu tố thiếu bền vững khi các khoản thu từ đất chiếm tới 34% tổng thu nội địa, trong bối cảnh dự toán thu tiền sử dụng đất năm 2027 được giao thấp hơn (bài không nêu so với mốc nào) (Báo Đà Nẵng, 11:38 04/12/2026; bài không nêu mức dự toán 2027). Các bài nguồn không nêu danh sách hay vị trí 36 khu đất sắp đấu giá.",
       image: "/images/news-bds-0712-body-dat-ngan-sach.webp",
       imageAlt:
         "Đồ họa ba thẻ. Thẻ 1: thu từ đất năm 2026 ước trên 26.600 tỷ đồng, bằng 166% dự toán 16.000 tỷ đồng; đấu giá, khai thác quỹ đất khoảng 2.788,7 tỷ đồng, riêng Dự án Tổ hợp công trình phục vụ Lễ hội pháo hoa quốc tế trúng đấu giá 1.752,7 tỷ đồng; đang chuẩn bị đấu giá 36 khu đất, giá trị dự kiến khoảng 5.374 tỷ đồng. Thẻ 2: Thuế thành phố lưu ý tổng thu ngân sách năm 2026 gần 91.000 tỷ đồng, thu từ đất chiếm tới 34% tổng thu nội địa, dự toán thu tiền sử dụng đất năm 2027 được giao thấp hơn. Thẻ 3: vật liệu xây dựng, theo Giám đốc Sở Công Thương ngày 04/12, tổng công suất khai thác theo giấy phép hiện hành mới chỉ đáp ứng khoảng 24% nhu cầu đất san lấp, hơn 52% nhu cầu đá và một tỷ lệ rất nhỏ đối với cát xây dựng. Dòng dưới: đây là số ước tính, chưa phải số quyết toán; các bài nguồn không nói giá nhà tăng hay giảm vì các yếu tố này. Không phải ảnh chụp.",
@@ -76,7 +76,7 @@ export const article = {
     },
     {
       heading: "Người mua nhà đọc các tin này thế nào?",
-      text: "Thứ nhất, «tháo gỡ» là xử lý vướng mắc để dự án được tiếp tục triển khai; các bài nguồn không nói dự án nào đã đủ điều kiện mở bán. Với từng dự án, người mua vẫn cần tự kiểm tra hồ sơ pháp lý, giấy phép xây dựng và văn bản đủ điều kiện bán nhà ở hình thành trong tương lai. Thứ hai, thu từ đất và đấu giá đất là số ngân sách; các bài nguồn không kết luận giá nhà tăng hay giảm. Thứ ba, Kế hoạch 618 là kế hoạch định hướng: các bài nguồn chưa nêu vị trí 5 bãi đỗ xe, tuyến đường sắt đô thị nào sẽ làm trước hay tổng vốn. Các tin này không nhắc phường Sơn Trà.",
+      text: "Lưu ý chung của website, không phải nội dung các bài báo: Thứ nhất, «tháo gỡ» là xử lý vướng mắc để dự án được tiếp tục triển khai; các bài nguồn không nói dự án nào đã đủ điều kiện mở bán. Với từng dự án, người mua vẫn cần tự kiểm tra hồ sơ pháp lý, giấy phép xây dựng và văn bản đủ điều kiện bán nhà ở hình thành trong tương lai. Thứ hai, thu từ đất và đấu giá đất là số ngân sách; các bài nguồn không kết luận giá nhà tăng hay giảm. Thứ ba, Kế hoạch 618 là kế hoạch định hướng: các bài nguồn chưa nêu vị trí 5 bãi đỗ xe, tuyến đường sắt đô thị nào sẽ làm trước hay tổng vốn. Các tin này không nhắc phường Sơn Trà.",
     },
     {
       text: "The Camellia Sơn Trà nằm tại giao lộ Lê Văn Lương – Lê Đức Thọ, phường Sơn Trà, cách biển Mân Thái khoảng 200 m. Chủ đầu tư là Công ty TNHH Địa ốc Thành Lâm. MBLAND phát triển dự án, WELAND phát triển kinh doanh. Pháp lý đã công bố trên website là sổ hồng sở hữu lâu dài. Giá sàn website từ 1,98 tỷ. Dự án đủ điều kiện bán nhà ở hình thành trong tương lai từ ngày 13.07.2026. Bàn giao dự kiến năm 2028.",
@@ -96,11 +96,11 @@ export const article = {
     },
     {
       heading: "Dự án được «tháo gỡ» có nghĩa là được mở bán ngay không?",
-      text: "Không, theo các bài nguồn. Báo Đà Nẵng (05/12/2026) chỉ ghi các dự án được tháo gỡ, tiếp tục triển khai; bài không nói dự án nào đã đủ điều kiện bán nhà. Người mua cần kiểm tra pháp lý từng dự án.",
+      text: "Các bài nguồn không nói như vậy. Báo Đà Nẵng (05/12/2026) chỉ ghi các dự án được tháo gỡ, tiếp tục triển khai và không nêu dự án nào đã đủ điều kiện bán nhà. Muốn biết một dự án cụ thể đã được bán chưa, người mua cần tự kiểm tra pháp lý của dự án đó.",
     },
     {
       heading: "Vì sao có nơi ghi 1.986, có nơi ghi 1.990 trường hợp?",
-      text: "Đây là số của hai thời điểm. Tuổi Trẻ (01/11/2026), dẫn Sở Tài chính, ghi 1.986/2.035 (97,6%); Báo Đà Nẵng (05/12/2026) ghi 1.990/2.035 (97,8%). Tương tự, với Nghị quyết 29, Tuổi Trẻ ghi danh mục 356 dự án, khu đất, còn Báo Đà Nẵng ghi 360 dự án đủ điều kiện, đã tháo gỡ 253/360.",
+      text: "Đây là số do hai bài báo đăng ở hai thời điểm khác nhau (01/11 và 05/12/2026). Tuổi Trẻ, dẫn Sở Tài chính, ghi 1.986/2.035 dự án, cơ sở nhà đất (97,6%); Báo Đà Nẵng ghi 1.990/2.035 trường hợp (97,8%). Với Nghị quyết 29, Tuổi Trẻ ghi danh mục 356 dự án, khu đất, còn Báo Đà Nẵng ghi 360 dự án đủ điều kiện, đã tháo gỡ 253/360. Các bài không giải thích nguyên nhân chênh lệch, nên người đọc nên xem đây là số của từng bài.",
     },
     {
       heading: "Đường sắt đô thị Đà Nẵng chạy qua đâu, khi nào làm?",
