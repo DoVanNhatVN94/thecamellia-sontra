@@ -46,7 +46,7 @@ export const article = {
       text: "Quy hoạch giữ cổng chính trên đường Ngô Quyền, dời cổng phụ trên đường này về phía Nam khoảng 6 m và bổ sung một cổng phụ ra đường Vũ Văn Dũng rộng 5,0 m. Trong quyết định, phần quy mô và bảng cân bằng sử dụng đất ghi 20.829 m², một dòng ở mục nội dung quy hoạch ghi 20.892 m²; bài dùng số 20.829 m².",
     },
     {
-      text: "Quyết định và thông báo không nêu thời điểm khởi công hay tổng mức đầu tư. Hai bài báo đăng khi thành phố phê duyệt chủ trương đầu tư hồi tháng 4/2026 cho thêm bối cảnh: theo Tuổi Trẻ (04/04/2026), dự án có tổng vốn gần 700 tỉ đồng từ ngân sách thành phố, nâng quy mô Trung tâm lên khoảng 350 giường bệnh, khối đa chức năng mới có 160 giường, và dự kiến triển khai xây dựng trong giai đoạn 2026–2029; Báo Công an Đà Nẵng (07/04/2026) ghi tổng mức đầu tư hơn 698 tỷ đồng và thời gian thực hiện dự án từ năm 2025–2029. Hai bài này ghi diện tích đất sau mở rộng là (khoảng) 20.859 m², khác với số 20.829 m² trong quyết định quy hoạch tháng 10/2026; website không tự giải thích chênh lệch.",
+      text: "Quyết định và thông báo không nêu thời điểm khởi công hay tổng mức đầu tư. Hai bài báo đăng khi thành phố phê duyệt chủ trương đầu tư hồi tháng 4/2026 cho thêm bối cảnh: theo Tuổi Trẻ (04/04/2026), dự án có tổng vốn gần 700 tỉ đồng từ ngân sách thành phố, nâng quy mô Trung tâm lên khoảng 350 giường bệnh, khối đa chức năng mới có 160 giường, và dự kiến triển khai xây dựng trong giai đoạn 2026–2029; Báo Công an Đà Nẵng (07/04/2026) ghi tổng mức đầu tư hơn 698 tỷ đồng và thời gian thực hiện dự án từ năm 2025–2029. Hai bài này ghi diện tích đất sau mở rộng là (khoảng) 20.859 m², khác số 20.829 m² trong quyết định quy hoạch tháng 10/2026; website không tự giải thích chênh lệch.",
     },
     {
       heading: "Ba buổi tiếp xúc cử tri trước kỳ họp cuối năm của HĐND phường An Hải",
@@ -73,7 +73,7 @@ export const article = {
     },
     {
       heading: "Sốt xuất huyết: An Hải họp rà soát ngày 04/12",
-      text: "Theo Cổng thông tin điện tử phường An Hải (07/12/2026), sáng 04/12 UBND phường họp nghe báo cáo, rà soát công tác phòng, chống sốt xuất huyết năm 2026, do bà Trần Thị Nhớ, Phó Chủ tịch Thường trực UBND phường, chủ trì. Trạm Y tế phường khuyến cáo người dân và trường học dành ít nhất 10 phút mỗi tuần kiểm tra, loại bỏ vật dụng chứa nước đọng; thường xuyên vệ sinh môi trường, diệt lăng quăng, bọ gậy; ngủ màn kể cả ban ngày; khi có biểu hiện sốt, nghi ngờ sốt xuất huyết thì đến cơ sở y tế để được khám, điều trị kịp thời. Tin của phường không nêu số ca bệnh.",
+      text: "Theo Cổng thông tin điện tử phường An Hải (07/12/2026), sáng 04/12 UBND phường họp nghe báo cáo, rà soát công tác phòng, chống sốt xuất huyết năm 2026, do bà Trần Thị Nhớ, Phó Chủ tịch Thường trực UBND phường, chủ trì. Tin của phường nêu các việc người dân và trường học cần làm: dành ít nhất 10 phút mỗi tuần kiểm tra, loại bỏ vật dụng chứa nước đọng; thường xuyên vệ sinh môi trường, diệt lăng quăng, bọ gậy; ngủ màn kể cả ban ngày; khi có biểu hiện sốt, nghi ngờ sốt xuất huyết thì đến cơ sở y tế để được khám, điều trị kịp thời. Tin của phường không nêu số ca bệnh.",
       links: [
         {
           to: "/tin-tuc/son-tra-tuan-tra-pha-bay-sot-xuat-huyet-17-11-2026",
@@ -83,7 +83,7 @@ export const article = {
     },
     {
       heading: "Người đang ở hoặc định mua nhà ở An Hải, Sơn Trà có thể để ý gì?",
-      text: "Lưu ý chung của website, không phải nội dung các tin và không phải hướng dẫn của cơ quan nhà nước. Quy hoạch tổng mặt bằng 1/500 cho biết trên giấy vị trí cổng, chiều cao và các khối nhà của Trung tâm Y tế khu vực Sơn Trà giai đoạn 2; văn bản không phải lệnh khởi công và không nêu tiến độ. Nếu anh chị cần chứng thực giấy tờ, giao dịch khi đang ở An Hải, có thể hỏi trước Trung tâm Phục vụ hành chính công phường xem việc của mình làm ở đâu, vì theo tin ngày 08/12 của phường, An Hải là một trong 16 xã, phường được chuyển giao thẩm quyền chứng thực giao dịch sang tổ chức hành nghề công chứng. Các ý kiến về hàng quán, vỉa hè hay lô đất trống là kiến nghị của cử tri, chưa phải quyết định mới của phường.",
+      text: "Lưu ý chung của website, không phải nội dung các tin và không phải hướng dẫn của cơ quan nhà nước. Quy hoạch tổng mặt bằng 1/500 cho biết trên giấy vị trí cổng, chiều cao và các khối nhà của Trung tâm Y tế khu vực Sơn Trà giai đoạn 2; văn bản này không nêu thời điểm khởi công và không nêu tiến độ. Nếu anh chị cần chứng thực giao dịch khi đang ở An Hải, có thể hỏi trước Trung tâm Phục vụ hành chính công phường xem việc của mình làm ở đâu, vì theo tin ngày 08/12 của phường, An Hải là một trong 16 xã, phường được chuyển giao thẩm quyền chứng thực giao dịch sang tổ chức hành nghề công chứng. Các ý kiến về hàng quán, vỉa hè hay lô đất trống là kiến nghị của cử tri, chưa phải quyết định mới của phường.",
       links: [
         {
           to: "/tin-tuc/son-tra-an-hai-nha-trung-bay-sinh-hoat-cong-dong-05-12-2026",
