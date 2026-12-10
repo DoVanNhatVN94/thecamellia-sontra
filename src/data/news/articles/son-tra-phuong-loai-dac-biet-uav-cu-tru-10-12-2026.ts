@@ -6,7 +6,7 @@ export const article = {
   title:
     "Sơn Trà 08–10/12: phường loại đặc biệt, phòng ngừa UAV, siết quản lý cư trú người nước ngoài",
   excerpt:
-    "Ngày 9/12/2026, Bộ Nội vụ ban hành Quyết định 1534/QĐ-BNV phân loại phường Sơn Trà là phường loại đặc biệt, cùng 4 phường khác của Đà Nẵng. Công an phường Sơn Trà tổ chức hội nghị về thiết bị bay không người lái (08/12) và cư trú của người nước ngoài (09/12). Cùng bài: cải tạo dải phân cách Võ Văn Kiệt ở An Hải, thu gom rác sau 22 giờ, Sơn Trà City Trail ngày 27/12.",
+    "Ngày 9/12/2026, Bộ Nội vụ ban hành Quyết định 1534/QĐ-BNV phân loại phường Sơn Trà là phường loại đặc biệt, cùng 4 phường khác của Đà Nẵng. UBND phường và Công an phường Sơn Trà tổ chức hội nghị về thiết bị bay không người lái (08/12); Công an phường tổ chức hội nghị về cư trú của người nước ngoài (09/12). Cùng bài: cải tạo dải phân cách Võ Văn Kiệt ở An Hải, thu gom rác sau 22 giờ, Sơn Trà City Trail ngày 27/12.",
   description:
     "Sơn Trà 08–10/12/2026: phường loại đặc biệt theo Quyết định 1534/QĐ-BNV; hội nghị phòng ngừa UAV, cư trú người nước ngoài; dải phân cách Võ Văn Kiệt; City Trail 27/12.",
   image: "/images/news-son-tra-1012-og.jpg",
@@ -24,7 +24,7 @@ export const article = {
   ],
   body: [
     {
-      text: "Từ ngày 08 đến sáng 10/12/2026, báo chí đưa một số tin liên quan trực tiếp đến phường Sơn Trà và phường An Hải: phường Sơn Trà được Bộ Nội vụ phân loại là phường loại đặc biệt, Công an phường Sơn Trà tổ chức hai hội nghị về thiết bị bay không người lái (UAV) và cư trú của người nước ngoài, dự án cải tạo dải phân cách đường Võ Văn Kiệt, thu gom rác ở khu vực du lịch sau 22 giờ và giải chạy Sơn Trà City Trail ngày 27/12. Bài này là bản tóm tắt của website từ các bài báo; không phải thông báo của Bộ Nội vụ, UBND TP Đà Nẵng, UBND hay Công an phường Sơn Trà, và không phải thông cáo của The Camellia Sơn Trà.",
+      text: "Từ ngày 08 đến sáng 10/12/2026, báo chí đưa một số tin liên quan trực tiếp đến phường Sơn Trà và phường An Hải: phường Sơn Trà được Bộ Nội vụ phân loại là phường loại đặc biệt, phường Sơn Trà có hội nghị về thiết bị bay không người lái (UAV, do UBND phường và Công an phường tổ chức ngày 08/12) và về cư trú của người nước ngoài (do Công an phường tổ chức ngày 09/12), dự án cải tạo dải phân cách đường Võ Văn Kiệt, thu gom rác ở khu vực du lịch sau 22 giờ và giải chạy Sơn Trà City Trail ngày 27/12. Bài này là bản tóm tắt của website từ các bài báo; không phải thông báo của Bộ Nội vụ, UBND TP Đà Nẵng, UBND hay Công an phường Sơn Trà, và không phải thông cáo của The Camellia Sơn Trà.",
     },
     {
       text: "Đồ họa dưới đây gom bốn ý chính. Đồ họa tóm tắt do website thiết kế, không phải văn bản chính thức và không phải ảnh chụp.",
