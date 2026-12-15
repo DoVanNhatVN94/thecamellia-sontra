@@ -53,7 +53,7 @@ export const article = {
         "Đồ họa hai vụ việc ở bán đảo Sơn Trà và bãi biển Mân Thái. Ngày 12/12, theo Báo Thanh Niên đăng 15:28 12/12/2026: Công an phường Sơn Trà xác minh clip 2 du khách vừa chạy xe máy vừa ném thức ăn cho khỉ; xác định là du khách đến từ Hà Nội, thuê xe máy; người cho thuê xe viết cam kết nhắc khách không cho khỉ và động vật hoang dã ăn, không mang thức ăn cho khỉ, không xả rác. Khoảng 10h ngày 14/12, theo Báo Tiền Phong đăng 05:30 15/12/2026: xe ô tô bán tải chở 3 người chạy thẳng xuống bãi biển Mân Thái, dừng gần sát mép nước để chụp ảnh; nhân viên Ban Quản lý nhắc nhở, yêu cầu đưa xe ra khỏi bãi biển; lối mòn dẫn xuống bãi biển Mân Thái đã được cắm bảng cấm. Các bài báo không nêu mức xử phạt.",
     },
     {
-      text: "Theo nội dung cam kết mà bài báo nêu, người cho thuê xe có trách nhiệm tuyên truyền, nhắc nhở người thuê xe không cho khỉ và các loài động vật hoang dã ăn dưới bất kỳ hình thức nào; không trêu chọc, dụ dỗ, tiếp cận hoặc tác động làm ảnh hưởng đến tập tính sinh sống tự nhiên của động vật; nhắc khách không mang thức ăn cho khỉ, không xả rác, vứt bỏ thức ăn, chấp hành các biển báo, hướng dẫn; đồng thời nhắc khách đội mũ bảo hiểm, không vi phạm quy định về trật tự, an toàn giao thông. Bài báo nêu Công an phường Sơn Trà đang tiếp tục xác minh danh tính 2 du khách để làm rõ, xử lý theo quy định; bài không nêu mức xử phạt. Bản Thông tin báo chí sáng 14/12/2026 (06:00) trên Cổng Thông tin điện tử TP Đà Nẵng cũng tóm tắt lại tin này của Báo Thanh Niên.",
+      text: "Theo nội dung cam kết mà bài báo nêu, người cho thuê xe có trách nhiệm tuyên truyền, nhắc nhở người thuê xe không cho khỉ và các loài động vật hoang dã ăn dưới bất kỳ hình thức nào; không trêu chọc, dụ dỗ, tiếp cận hoặc tác động làm ảnh hưởng đến tập tính sinh sống tự nhiên của động vật; nhắc khách không mang thức ăn cho khỉ, không xả rác, vứt bỏ thức ăn, chấp hành các biển báo, hướng dẫn; đồng thời nhắc khách đội mũ bảo hiểm, không vi phạm quy định về trật tự, an toàn giao thông. Bài báo nêu Công an phường Sơn Trà đang tiếp tục xác minh danh tính 2 du khách để làm rõ, xử lý theo quy định; bài không nêu mức xử phạt. Bản Thông tin báo chí sáng 14/12/2026 (06:00) trên Cổng Thông tin điện tử TP Đà Nẵng cũng tóm tắt lại tin này của Báo Thanh Niên. Znews (15:58 13/12/2026) lại ghi: “Ngày 13/12, Công an phường Sơn Trà… tiếp nhận phản ánh của người dân…”.",
     },
     {
       heading: "Ô tô bán tải chạy xuống bãi biển Mân Thái",
@@ -95,7 +95,7 @@ export const article = {
     },
     {
       heading: "Cho khỉ ăn ở bán đảo Sơn Trà bị phạt bao nhiêu?",
-      text: "Các bài nguồn không nói như vậy. Báo Thanh Niên (15:28 12/12/2026) chỉ nêu Công an phường Sơn Trà đang tiếp tục xác minh danh tính 2 du khách để làm rõ, xử lý theo quy định; Báo Đà Nẵng (07:40 15/12/2026) khuyến cáo người dân và du khách không cho động vật hoang dã ăn.",
+      text: "Các bài nguồn không nêu điều này. Báo Thanh Niên (15:28 12/12/2026) chỉ nêu Công an phường Sơn Trà đang tiếp tục xác minh danh tính 2 du khách để làm rõ, xử lý theo quy định; Báo Đà Nẵng (07:40 15/12/2026) khuyến cáo người dân và du khách không cho động vật hoang dã ăn.",
     },
     {
       heading: "Có được chạy ô tô xuống bãi biển Mân Thái không?",
@@ -103,7 +103,7 @@ export const article = {
     },
     {
       heading: "Bán đảo Sơn Trà có tạm dừng tham quan không?",
-      text: "Các bài nguồn không nói như vậy. Báo Đà Nẵng (07:40 15/12/2026) chỉ đưa khuyến cáo: khi có mưa lớn hoặc xuất hiện dấu hiệu thời tiết bất lợi, người tham quan cần chủ động tạm dừng các hoạt động hiking, khám phá rừng và tuân thủ hướng dẫn của lực lượng chức năng.",
+      text: "Các bài nguồn không nêu điều này. Báo Đà Nẵng (07:40 15/12/2026) chỉ đưa khuyến cáo: khi có mưa lớn hoặc xuất hiện dấu hiệu thời tiết bất lợi, người tham quan cần chủ động tạm dừng các hoạt động hiking, khám phá rừng và tuân thủ hướng dẫn của lực lượng chức năng.",
     },
     {
       heading: "Các tin này có liên quan đến The Camellia Sơn Trà không?",
@@ -111,7 +111,7 @@ export const article = {
     },
     {
       heading: "Lưu ý",
-      text: "Thông tin tổng hợp từ báo chí và Cổng Thông tin điện tử TP Đà Nẵng, mang tính tham khảo; không phải văn bản chính thức. Nguồn: Báo Đà Nẵng (Khánh Ngân; Bảo đảm an toàn khi tham quan, trải nghiệm trên bán đảo Sơn Trà), 07:40 15/12/2026 — https://baodanang.vn/bao-dam-an-toan-khi-tham-quan-trai-nghiem-tren-ban-dao-son-tra-3361633.html ; Báo Thanh Niên (Huy Đạt; Công an xác minh clip cặp nam nữ ném thức ăn cho khỉ ở bán đảo Sơn Trà), 15:28 12/12/2026 — https://thanhnien.vn/cong-an-xac-minh-clip-cap-nam-nu-nem-thuc-an-cho-khi-o-ban-dao-son-tra-185261212150029356.htm ; Báo Tiền Phong (Thanh Hiền; Du khách lái ô tô xuống thẳng bãi biển Đà Nẵng chụp ảnh), 05:30 15/12/2026 — https://tienphong.vn/du-khach-lai-o-to-xuong-thang-bai-bien-da-nang-chup-anh-post1903018.tpo ; Cổng Thông tin điện tử TP Đà Nẵng (Thông tin báo chí sáng 14-12-2026), 06:00 14/12/2026 — https://cttdt.danangportal.gov.vn/vi/web/dng/w/thong-tin-bao-chi-sang-14-12-2026 . Giờ đăng theo giờ Việt Nam. Bài không nêu tên người dân thường được nhắc trong nguồn.",
+      text: "Thông tin tổng hợp từ báo chí và Cổng Thông tin điện tử TP Đà Nẵng, mang tính tham khảo; không phải văn bản chính thức. Nguồn: Báo Đà Nẵng (Khánh Ngân; Bảo đảm an toàn khi tham quan, trải nghiệm trên bán đảo Sơn Trà), 07:40 15/12/2026 — https://baodanang.vn/bao-dam-an-toan-khi-tham-quan-trai-nghiem-tren-ban-dao-son-tra-3361633.html ; Báo Thanh Niên (Huy Đạt; Công an xác minh clip cặp nam nữ ném thức ăn cho khỉ ở bán đảo Sơn Trà), 15:28 12/12/2026 — https://thanhnien.vn/cong-an-xac-minh-clip-cap-nam-nu-nem-thuc-an-cho-khi-o-ban-dao-son-tra-185261212150029356.htm ; Báo Tiền Phong (Thanh Hiền; Du khách lái ô tô xuống thẳng bãi biển Đà Nẵng chụp ảnh), 05:30 15/12/2026 — https://tienphong.vn/du-khach-lai-o-to-xuong-thang-bai-bien-da-nang-chup-anh-post1903018.tpo ; Cổng Thông tin điện tử TP Đà Nẵng (Thông tin báo chí sáng 14-12-2026), 06:00 14/12/2026 — https://cttdt.danangportal.gov.vn/vi/web/dng/w/thong-tin-bao-chi-sang-14-12-2026 ; Znews (Châu Sa; Xác minh du khách ném thức ăn cho khỉ ở bán đảo Sơn Trà), 15:58 13/12/2026 — https://lifestyle.zingnews.vn/xac-minh-du-khach-nem-thuc-an-cho-khi-o-ban-dao-son-tra-post1703147.html . Giờ đăng theo giờ Việt Nam. Bài không nêu tên người dân thường được nhắc trong nguồn.",
     },
   ],
 } satisfies NewsArticle;
