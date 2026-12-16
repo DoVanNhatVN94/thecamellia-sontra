@@ -4,7 +4,7 @@ export const article = {
   slug: "thanh-khoan-thang-11-lai-suat-da-nang-16-12-2026",
   date: "16.12.2026",
   title:
-    "Đà Nẵng tháng 11: căn hộ tiêu thụ giảm 48%, lãi suất khó giảm nhanh: người mua nhà đọc sao?",
+    "Đà Nẵng tháng 11: căn hộ tiêu thụ giảm 48% so với tháng trước, lãi suất khó giảm nhanh: người mua nhà đọc sao?",
   excerpt:
     "Theo báo cáo DKRA Consulting tháng 11/2026 (Tạp chí Thương trường dẫn ngày 15/12), lượng tiêu thụ căn hộ sơ cấp ở Đà Nẵng giảm 48% so với tháng trước, đất nền giảm 50%, giá thứ cấp giảm khoảng 1–3%. Cùng lúc, vài ngân hàng hạ lãi tiền gửi nhưng các chuyên gia dự báo lãi suất khó giảm nhanh đầu năm 2027. Bài không kết luận giá nhà.",
   description:
@@ -54,7 +54,7 @@ export const article = {
       text: "Theo VnExpress (Quỳnh Trang, 12:40 10/12/2026), VIB vừa giảm 0,5 điểm phần trăm lãi suất tiết kiệm trực tuyến với các kỳ hạn từ 6 tháng trở lên, về 5,5% đến 6,5% một năm. Trong hai tuần trước đó, UOB giảm 0,1 điểm phần trăm với tiền gửi trực tuyến 9–12 tháng xuống 5,6%, còn Agribank vào cuối tháng 11 giảm 1,3 đến 3 điểm phần trăm với tiền gửi trực tuyến, xuống mức cao nhất 5,5% một năm. Cũng theo bài báo, nhóm phân tích Techcombank cho rằng lãi suất huy động có thể giảm 0,5 điểm phần trăm trong những tháng cuối năm 2026, sau đó đi ngang trong năm 2027.",
       image: "/images/news-bds-1612-body-lai-suat.webp",
       imageAlt:
-        "Đồ họa ba thẻ về lãi suất cuối năm 2026. Thẻ 1, vài nơi hạ lãi tiền gửi: VIB giảm 0,5 điểm phần trăm tiền gửi trực tuyến từ 6 tháng, còn 5,5–6,5%/năm; Agribank giảm 1,3–3 điểm phần trăm tiền gửi trực tuyến, cao nhất còn 5,5%/năm; UOB giảm 0,1 điểm phần trăm kỳ hạn 9–12 tháng, còn 5,6%. Thẻ 2, áp lực vẫn còn: Fed tăng lãi suất 0,25 điểm phần trăm, lên 4–4,25%/năm; SHS dự báo lãi chào thực tế có thể ở 8,3–9%/năm đến hết quý II/2027; Mirae Asset đánh giá lãi huy động có thể chịu sức ép đến cuối năm 2027. Thẻ 3, với khoản vay mua nhà: lãi phải trả phụ thuộc ngày điều chỉnh và công thức trong hợp đồng; khoản vay vừa hết ưu đãi có thể chuyển sang mức lãi cao hơn; giảm lãi vay đầu năm 2027 có thể rõ hơn ở khoản giải ngân mới đủ điều kiện. Chân đồ họa: Techcombank dự báo lãi huy động có thể giảm 0,5 điểm phần trăm những tháng cuối 2026, rồi đi ngang năm 2027.",
+        "Đồ họa ba thẻ về lãi suất cuối năm 2026. Thẻ 1, vài nơi hạ lãi tiền gửi: VIB giảm 0,5 điểm phần trăm tiền gửi trực tuyến từ 6 tháng, còn 5,5–6,5%/năm; Agribank giảm 1,3–3 điểm phần trăm tiền gửi trực tuyến, cao nhất còn 5,5%/năm; UOB giảm 0,1 điểm phần trăm kỳ hạn 9–12 tháng, còn 5,6%. Thẻ 2, áp lực vẫn còn: Fed tăng lãi suất 0,25 điểm phần trăm, lên 4–4,25%/năm; SHS dự báo lãi chào thực tế có thể ở 8,3–9%/năm đến hết quý II/2027; Mirae Asset đánh giá lãi huy động có thể chịu sức ép đến cuối năm 2027. Thẻ 3, với khoản vay mua nhà: lãi phải trả phụ thuộc ngày điều chỉnh và công thức trong hợp đồng; khoản vay vừa hết ưu đãi có thể chuyển sang mức lãi cao hơn; giảm lãi vay nửa đầu năm 2027 có thể rõ hơn ở khoản giải ngân mới đủ điều kiện. Chân đồ họa: Techcombank dự báo lãi huy động có thể giảm 0,5 điểm phần trăm những tháng cuối 2026, rồi đi ngang năm 2027.",
       imageCaption:
         "Đồ họa tóm tắt do website thiết kế từ VnExpress (12:40, 10/12/2026), Dân trí (16:50, 10/12/2026) và Tạp chí Thương trường (10:31, 15/12/2026). Các con số dự báo là của ngân hàng, công ty chứng khoán được trích trong bài nguồn. Không phải ảnh chụp.",
     },
@@ -85,7 +85,7 @@ export const article = {
     },
     {
       heading: "Số liệu, cách ghi khác nhau giữa các bài báo",
-      text: "Ngày Fed tăng lãi suất: Tạp chí Thương trường (10:31 15/12) ghi «Ngày 9/12», Dân trí (16:50 10/12) nhắc «động thái tăng lãi suất rạng sáng 10/12»; chênh lệch có thể do múi giờ Mỹ và Việt Nam, website ghi nguyên văn theo từng nguồn. Số liệu DKRA tháng 11/2026 trong bài được lấy theo Tạp chí Thương trường; trang DKRA có liệt kê «Bản tin thị trường bất động sản nhà ở TP. Đà Nẵng tháng 11/2026» nhưng website chưa đối chiếu trực tiếp bản tin gốc vì tải về cần đăng ký.",
+      text: "Ngày Fed tăng lãi suất: Tạp chí Thương trường (10:31 15/12) ghi «Ngày 9/12», Dân trí (16:50 10/12) nhắc «động thái tăng lãi suất rạng sáng 10/12». Hai bài nguồn ghi ngày khác nhau; các bài nguồn không nêu nguyên nhân chênh lệch. Website ghi nguyên văn theo từng nguồn. Số liệu DKRA tháng 11/2026 trong bài được lấy theo Tạp chí Thương trường; trang DKRA có liệt kê «Bản tin thị trường bất động sản nhà ở TP. Đà Nẵng tháng 11/2026» nhưng website chưa đối chiếu trực tiếp bản tin gốc vì tải về cần đăng ký.",
     },
     {
       heading: "Người mua nhà đọc các tin này thế nào?",
